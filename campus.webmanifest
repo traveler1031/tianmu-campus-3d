@@ -1,0 +1,10 @@
+{
+  "name": "天目高级中学 · 3D 校园漫游",
+  "short_name": "天高校园",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "background_color": "#102e32",
+  "theme_color": "#102e32"
+}
